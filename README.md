@@ -1,24 +1,36 @@
-TCP Client–Server Java Project:
-A simple Java application demonstrating TCP socket programming through a basic server–client model.
-The server listens for incoming connections, and the client sends commands such as ENC, DEC, and Q.
-The project focuses on message exchange, input validation, and error-handling between both sides.
+# 🔌 TCP Client-Server Java Project
 
-Features:
-TCP connection between client and server
-Command handling (ENC / DEC / Q)
-Input validation on the client
-Random error generation for testing
-Clear server and client responses
+A simple Java application demonstrating TCP socket programming through a basic server-client model. The server listens for incoming connections, and the client sends commands for encryption/decryption operations.
 
-Technologies:
-Java
-TCP Sockets
-I/O Streams
+## ✨ Features
+- **TCP Connection** - Reliable client-server communication
+- **Command Handling** - Support for ENC, DEC, and Q commands
+- **Input Validation** - Comprehensive client-side validation
+- **Error Handling** - Robust error detection and reporting
+- **Random Error Generation** - Testing robustness with simulated errors
 
-Files:
-Server.java  
-Client.java  
+## 🛠️ Technologies
+- Java
+- TCP Sockets
+- I/O Streams
+- Multi-threading
 
-How It Works:
-Server: waits for client requests and processes them.
-Client: sends commands and displays server responses.
+## 📁 Files
+- `Server.java` - Server application handling client requests
+- `Client.java` - Client application for user interaction
+
+## 🚀 How It Works
+**Server:**
+- Waits for client connections on port 222
+- Processes encryption/decryption requests
+- Returns formatted responses
+
+**Client:**
+- Connects to server and sends commands
+- Handles user input and validation
+- Displays server responses
+
+## 📋 Available Commands
+- `ENC` - Encrypt text with provided key
+- `DEC` - Decrypt text with provided key
+- `Q` - Quit application
